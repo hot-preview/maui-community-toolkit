@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<pages:BasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                x:Class="CommunityToolkit.Maui.PreviewTests.Pages.Views.ShowPopupInOnAppearingPage"
+                xmlns:pages="clr-namespace:CommunityToolkit.Maui.PreviewTests.Pages"
+                xmlns:viewModels="clr-namespace:CommunityToolkit.Maui.PreviewTests.ViewModels.Views"
+                Title="ShowPopupInOnAppearingPage"
+                x:TypeArguments="viewModels:ShowPopupInOnAppearingPageViewModel"
+                x:DataType="viewModels:ShowPopupInOnAppearingPageViewModel">
+    <VerticalStackLayout Spacing="12">
+        <Label 
+            Text="This page demonstrates that we now support showing a popup before the platform is even ready."/>
+        <Label 
+            Text="Be careful displaying Popup in OnAppearing because OnAppearing will fire again when the Popup is closed." />
+        <Label 
+            Text="In this sample, we add `bool hasPopupBeenShown` to ensure we only display the Popup once in the OnAppearing method."/>
+    </VerticalStackLayout>
+</pages:BasePage>
